@@ -49,10 +49,10 @@ body::before {
     height: 100%;
     z-index: 0;
     pointer-events: none;
-    background-image: url("waves.svg");
+    background-image: url("IMG_5315.png");
     background-position: center center;
     background-repeat: no-repeat;
-    background-size: 100% 100%;
+    background-size: cover;
     opacity: 0.96;
 }
 
@@ -245,7 +245,7 @@ hr {
     }
 
     body::before {
-        background-size: 100% 58vw;
-        background-position: center 4vw;
+        background-size: cover;
+        background-position: center center;
     }
 }
