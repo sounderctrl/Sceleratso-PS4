@@ -52,7 +52,7 @@ body::before {
     background-image: url("IMG_53152.jpg");
     background-position: center center;
     background-repeat: no-repeat;
-    background-size: 100% 100%;
+    background-size: cover;
     opacity: 0.96;
 }
 
