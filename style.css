@@ -1,4 +1,5 @@
 html {
+    background-image: none !important;
     background-color: #080809 !important;
     color: #ffffff;
     text-align: center;
@@ -14,12 +15,45 @@ body {
     padding: 0;
     overflow: hidden;
     background-color: #080809;
-    background-image: url("IMG_5315.png");
-    background-position: center center;
+    background-image:
+        linear-gradient(
+            90deg,
+            #080809 0%,
+            rgba(8, 8, 9, 0.85) 8%,
+            rgba(8, 8, 9, 0) 22%,
+            rgba(8, 8, 9, 0) 78%,
+            rgba(8, 8, 9, 0.85) 92%,
+            #080809 100%
+        ),
+        linear-gradient(
+            180deg,
+            rgba(155, 20, 45, 0.48) 0%,
+            rgba(130, 16, 37, 0.34) 3.4%,
+            rgba(95, 12, 28, 0.20) 6.8%,
+            rgba(58, 8, 17, 0.09) 10.1%,
+            rgba(26, 4, 10, 0.03) 12.8%,
+            rgba(8, 8, 9, 0) 15%
+        );
+    background-position: center top;
     background-repeat: no-repeat;
-    background-size: cover;
     color: white;
     font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+    background-image: url("waves.svg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    opacity: 0.96;
 }
 
 #menu,
@@ -203,8 +237,15 @@ hr {
 }
 
 @media (orientation: portrait) {
+
     body {
-        background-size: cover;
-        background-position: center center;
+        background-size: 100% 100%, 100% 780px;
+        background-position: center top, center top;
+        background-repeat: no-repeat, no-repeat;
+    }
+
+    body::before {
+        background-size: 100% 58vw;
+        background-position: center 4vw;
     }
 }
